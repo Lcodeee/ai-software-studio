@@ -1,0 +1,25 @@
+https://github.com/Lcodeee/ai-software-studio.git
+
+
+npm i --save-dev @types/express
+
+
+// inside client!!!
+npm install react-markdown remark-gfm
+
+
+recipes from a picture, user can take a picture of ingredients they have and get back up to 20 offers for recipes
+
+
+-------------------------------------------------
+POST http://localhost:3000/api/project
+{
+  "idea": "Build a task management application"
+}
+
+
+{
+  "idea":
+  "Build a task management application"
+}
+-------------------------------------------------

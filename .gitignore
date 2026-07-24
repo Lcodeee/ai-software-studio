@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+*.env
+.env.*
+
+# Build output
+dist/
+build/
+
+# Generated artifacts and code
+server/artifacts/
+server/output/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
